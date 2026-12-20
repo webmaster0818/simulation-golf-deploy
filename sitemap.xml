@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://golf-simulate.com/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://golf-simulate.com/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://golf-simulate.com/area/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://golf-simulate.com/brand/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://golf-simulate.com/equipment/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://golf-simulate.com/equipment/toptracer/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://golf-simulate.com/equipment/toptracer/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://golf-simulate.com/equipment/trackman/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://golf-simulate.com/data/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://golf-simulate.com/data/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://golf-simulate.com/area/hokkaido/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://golf-simulate.com/area/ibaraki/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://golf-simulate.com/area/saitama/</loc><lastmod>2026-12-19</lastmod></url>
@@ -18,7 +18,7 @@
   <url><loc>https://golf-simulate.com/area/hiroshima/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://golf-simulate.com/area/miyagi/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://golf-simulate.com/area/aichi/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://golf-simulate.com/area/osaka/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://golf-simulate.com/area/osaka/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://golf-simulate.com/area/hyogo/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://golf-simulate.com/area/tottori/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://golf-simulate.com/area/fukuoka/</loc><lastmod>2026-12-19</lastmod></url>
@@ -127,10 +127,10 @@
   <url><loc>https://golf-simulate.com/brand/tokyo-indoor-golf/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://golf-simulate.com/brand/como-golfers-academy/</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://golf-simulate.com/brand/zero-fusion/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://golf-simulate.com/feature/private-room/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://golf-simulate.com/feature/open-24h/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://golf-simulate.com/feature/parking/</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://golf-simulate.com/feature/free-trace/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://golf-simulate.com/feature/private-room/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://golf-simulate.com/feature/open-24h/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://golf-simulate.com/feature/parking/</loc><lastmod>2026-12-20</lastmod></url>
+  <url><loc>https://golf-simulate.com/feature/free-trace/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/fit24-indoor-golf-sapporokita42/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/fit24-indoor-golf-atsubetsu/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/fit24-indoor-golf-tsukubagakuen/</loc><lastmod>2026-12-15</lastmod></url>
@@ -307,7 +307,7 @@
   <url><loc>https://golf-simulate.com/facility/toptracer-365golfclub-hikone/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-365golfclub-nagahama/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-miyagi-golfgarden/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://golf-simulate.com/facility/toptracer-abuyama/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://golf-simulate.com/facility/toptracer-abuyama/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-accordia-garden-chigasaki/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-accordia-garden-chofu/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-accordia-garden-fukui/</loc><lastmod>2026-12-15</lastmod></url>
@@ -583,7 +583,7 @@
   <url><loc>https://golf-simulate.com/facility/stepgolf-store-133183/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/stepgolf-sugita/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/stepgolf-takadanobaba/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://golf-simulate.com/facility/stepgolf-takatsuki/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://golf-simulate.com/facility/stepgolf-takatsuki/</loc><lastmod>2026-12-20</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/stepgolf-takenotsuka-nikkokaido/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/stepgolf-tamasakai/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/stepgolf-tamasen/</loc><lastmod>2026-12-15</lastmod></url>
