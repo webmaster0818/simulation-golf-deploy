@@ -10,8 +10,8 @@
   <url><loc>https://golf-simulate.com/area/hokkaido/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/area/ibaraki/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/area/saitama/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://golf-simulate.com/area/chiba/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://golf-simulate.com/area/tokyo/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://golf-simulate.com/area/chiba/</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://golf-simulate.com/area/tokyo/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/area/kanagawa/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://golf-simulate.com/area/nagano/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/area/shizuoka/</loc><lastmod>2026-12-23</lastmod></url>
@@ -81,7 +81,7 @@
   <url><loc>https://golf-simulate.com/area/tokyo/minato/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/area/tokyo/shinjuku/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/area/kanagawa/yokohama-kanagawa/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://golf-simulate.com/area/tokyo/setagaya/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://golf-simulate.com/area/tokyo/setagaya/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/area/kanagawa/yokohama-aoba/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/area/kanagawa/yokohama-totsuka/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/area/tokyo/itabashi/</loc><lastmod>2026-12-23</lastmod></url>
@@ -116,7 +116,7 @@
   <url><loc>https://golf-simulate.com/brand/mygol/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://golf-simulate.com/brand/club19/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/brand/miragolf/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://golf-simulate.com/brand/smartgolf/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://golf-simulate.com/brand/smartgolf/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/brand/hyperion/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/brand/yourgolfspace/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/brand/ganttgolf/</loc><lastmod>2026-12-25</lastmod></url>
@@ -128,7 +128,7 @@
   <url><loc>https://golf-simulate.com/brand/como-golfers-academy/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/brand/zero-fusion/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/feature/private-room/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://golf-simulate.com/feature/open-24h/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://golf-simulate.com/feature/open-24h/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/feature/parking/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://golf-simulate.com/feature/free-trace/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/fit24-indoor-golf-sapporokita42/</loc><lastmod>2026-12-23</lastmod></url>
@@ -273,7 +273,7 @@
   <url><loc>https://golf-simulate.com/facility/swing247-hon-komagome/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/swing247-kamata/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/swing247-kayabacho/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://golf-simulate.com/facility/swing247-omori/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://golf-simulate.com/facility/swing247-omori/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/swing247-ogikubo/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/swing247-shinjuku/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/swing247-kasuga/</loc><lastmod>2026-12-23</lastmod></url>
@@ -332,7 +332,7 @@
   <url><loc>https://golf-simulate.com/facility/toptracer-daijuohbu/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-daijuseto/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-daisen/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://golf-simulate.com/facility/toptracer-diamondgolf/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://golf-simulate.com/facility/toptracer-diamondgolf/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-dousoen/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-driving-range-ts/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-englishgarden-golfclub/</loc><lastmod>2026-12-23</lastmod></url>
@@ -340,7 +340,7 @@
   <url><loc>https://golf-simulate.com/facility/toptracer-esaka/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-f-one/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-four-seasons-golf-garden/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://golf-simulate.com/facility/toptracer-fukakusa/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://golf-simulate.com/facility/toptracer-fukakusa/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-funaborigolf/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-funfungolf/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-fuyougolf/</loc><lastmod>2026-12-23</lastmod></url>
@@ -373,7 +373,7 @@
   <url><loc>https://golf-simulate.com/facility/toptracer-jgs/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-johganji/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-jumbogolfgarden/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://golf-simulate.com/facility/toptracer-kabayagolf/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://golf-simulate.com/facility/toptracer-kabayagolf/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-kashiba/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-kashiyama/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-kawaguchi/</loc><lastmod>2026-12-23</lastmod></url>
@@ -382,7 +382,7 @@
   <url><loc>https://golf-simulate.com/facility/toptracer-kitasupo/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-konosu-jumbo-golf-center/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-koyo/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://golf-simulate.com/facility/toptracer-ksfukuokaito/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://golf-simulate.com/facility/toptracer-ksfukuokaito/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-ksgolfgarden-saga/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-ksp-hikone/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/toptracer-ksp-kibougaoka/</loc><lastmod>2026-12-27</lastmod></url>
@@ -652,7 +652,7 @@
   <url><loc>https://golf-simulate.com/facility/zengolf-ageo/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/zengolf-akabane/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/zengolf-akebonobashi/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://golf-simulate.com/facility/zengolf-centerkita/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://golf-simulate.com/facility/zengolf-centerkita/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/zengolf-chibachuo/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/zengolf-daikanyama/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/zengolf-dokkyodaigakumae/</loc><lastmod>2026-12-23</lastmod></url>
@@ -829,7 +829,7 @@
   <url><loc>https://golf-simulate.com/facility/mygol-moriya/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/mygol-oyama/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/mygol-higashikawaguchi/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://golf-simulate.com/facility/mygol-koshigaya/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://golf-simulate.com/facility/mygol-koshigaya/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/mygol-kawaguchi/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/mygol-kitaurawaekimae/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/mygol-soka/</loc><lastmod>2026-12-23</lastmod></url>
@@ -917,7 +917,7 @@
   <url><loc>https://golf-simulate.com/facility/miragolf-fujiedashida/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/miragolf-yanagicho/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/miragolf-shimizukitawaki/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://golf-simulate.com/facility/miragolf-hamakita/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://golf-simulate.com/facility/miragolf-hamakita/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/miragolf-kuniyoshida/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/miragolf-yosoji/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/miragolf-toumei/</loc><lastmod>2026-12-23</lastmod></url>
@@ -980,13 +980,13 @@
   <url><loc>https://golf-simulate.com/facility/smartgolf-higashinagasaki/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-higashiomiya/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-higashishinjuku/</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://golf-simulate.com/facility/smartgolf-higashitamagawa/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://golf-simulate.com/facility/smartgolf-higashitamagawa/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-higashiyukigaya/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-hirai/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-hiyoshi/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-hongo-3chome/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-ichikawa/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://golf-simulate.com/facility/smartgolf-ichikawa-ekimae/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://golf-simulate.com/facility/smartgolf-ichikawa-ekimae/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-ikedajonan/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-ikegamiekimae/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-ikejiriohashi/</loc><lastmod>2026-12-23</lastmod></url>
@@ -996,7 +996,7 @@
   <url><loc>https://golf-simulate.com/facility/smartgolf-irinakaekimae/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-issya/</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-itabashi/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://golf-simulate.com/facility/smartgolf-itsutsubashi/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://golf-simulate.com/facility/smartgolf-itsutsubashi/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-jiyugaokakuhonbutsu/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-joshin/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-jujo/</loc><lastmod>2026-12-23</lastmod></url>
@@ -1006,7 +1006,7 @@
   <url><loc>https://golf-simulate.com/facility/smartgolf-kamiikebukuro/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-kamikitazawa/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-kaminoge/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://golf-simulate.com/facility/smartgolf-kamisugi-kita/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://golf-simulate.com/facility/smartgolf-kamisugi-kita/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-kamiuma/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-kanamachi/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-kanamecho/</loc><lastmod>2026-12-23</lastmod></url>
@@ -1072,7 +1072,7 @@
   <url><loc>https://golf-simulate.com/facility/smartgolf-nerimakasugacho/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-niigata-bentensen/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-nipponbashi-higashi/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://golf-simulate.com/facility/smartgolf-nippori-chuo/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://golf-simulate.com/facility/smartgolf-nippori-chuo/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-nishiazabu/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-nishieifuku/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-nishijin-ekimae/</loc><lastmod>2026-12-23</lastmod></url>
@@ -1093,7 +1093,7 @@
   <url><loc>https://golf-simulate.com/facility/smartgolf-ontakesan/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-ookayama/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-oshiageekimae/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://golf-simulate.com/facility/smartgolf-otobashi/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://golf-simulate.com/facility/smartgolf-otobashi/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-otorii/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-otsuka/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-oyama/</loc><lastmod>2026-12-23</lastmod></url>
@@ -1148,7 +1148,7 @@
   <url><loc>https://golf-simulate.com/facility/smartgolf-toritsukasei/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-tsujido/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-tsunashima/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://golf-simulate.com/facility/smartgolf-tsurumai-osu/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://golf-simulate.com/facility/smartgolf-tsurumai-osu/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-tsurumi/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-tsuzukifureainooka/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/facility/smartgolf-ukimafunado/</loc><lastmod>2026-12-23</lastmod></url>
@@ -1353,10 +1353,10 @@
   <url><loc>https://golf-simulate.com/facility/executive-golf-range-sakaisujihonmachi/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/lesson/beginner/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/brand/rizapgolf/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://golf-simulate.com/brand/rizapgolf/nagoya/</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://golf-simulate.com/brand/rizapgolf/nagoya/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/brand/rizapgolf/kyoto/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/brand/rizapgolf/ginza/</loc><lastmod>2026-12-23</lastmod></url>
-  <url><loc>https://golf-simulate.com/brand/rizapgolf/yokohama/</loc><lastmod>2026-12-23</lastmod></url>
+  <url><loc>https://golf-simulate.com/brand/rizapgolf/yokohama/</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://golf-simulate.com/brand/rizapgolf/kawasaki/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/brand/rizapgolf/chiba/</loc><lastmod>2026-12-23</lastmod></url>
   <url><loc>https://golf-simulate.com/brand/rizapgolf/hiroshima/</loc><lastmod>2026-12-23</lastmod></url>
